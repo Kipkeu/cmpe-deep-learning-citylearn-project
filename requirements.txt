@@ -1,0 +1,19 @@
+# Core
+python>=3.9
+
+# Data processing
+numpy>=1.23
+pandas>=1.5
+
+# Machine learning
+scikit-learn>=1.2
+
+# Deep learning
+tensorflow>=2.12
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+
+# Utilities
+tqdm>=4.65

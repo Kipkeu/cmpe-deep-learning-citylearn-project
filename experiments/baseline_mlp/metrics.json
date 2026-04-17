@@ -1,0 +1,5 @@
+{
+    "model": "baseline_mlp",
+    "test_MAE": 2.37678129278105,
+    "test_RMSE": 3.1139175786283757
+}

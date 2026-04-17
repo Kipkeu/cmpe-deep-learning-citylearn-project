@@ -1,0 +1,5 @@
+{
+    "model": "baseline_linear",
+    "test_MAE": 2.3679288952991557,
+    "test_RMSE": 3.6990872112839317
+}
